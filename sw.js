@@ -2,7 +2,7 @@
 // - Archivos propios: caché primero (se actualiza en segundo plano).
 // - GSAP / Lenis (CDN): se guardan la primera vez que cargan.
 // - Supabase y cualquier otra petición: siempre a la red.
-const VERSION = 'tefilin-v2';
+const VERSION = 'tefilin-v3';
 
 // Avisos push (los envía la Edge Function "tick" de Supabase)
 self.addEventListener('push', e => {
@@ -19,7 +19,7 @@ self.addEventListener('notificationclick', e => {
     return clients.openWindow('./');
   }));
 });
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
+const SHELL = ['./', './index.html', './glass.css', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 const CDN = ['cdnjs.cloudflare.com', 'cdn.jsdelivr.net'];
 
 self.addEventListener('install', e => {
